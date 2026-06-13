@@ -1,0 +1,70 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# Ignored default folder with query files
+/queries/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+# If you have a package-lock.json you may still commit it
+
+# Backend Python env / caches
+backend/.venv/
+backend/venv/
+backend/env/
+backend/__pycache__/
+**/*.pyc
+backend/recordings/
+backend/*.sqlite
+*.log
+
+# Env & secrets
+.env
+backend/.env
+frontend/.env
+.env.local
+esp32/secrets.h
+*.key
+*.pem
+
+# ESP-IDF / embedded build
+esp32/build/
+esp32/.idf/
+esp32/.cmake/
+esp32/sdkconfig.old
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# Misc
+coverage/
+.cache/
+dist/
+*.tgz
+
+# Temporary files
+*.tmp
+*.temp
+
+# Platform-specific
+Thumbs.db
+.DS_Store
+
+# Large assets (use Git LFS if needed)
+# e.g. assets/*.mp4
